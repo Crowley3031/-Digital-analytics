@@ -1,0 +1,3 @@
+/mnt/c/Garbuzishe/Digital culture/build/CMakeFiles/gym_trainer.dir
+/mnt/c/Garbuzishe/Digital culture/build/CMakeFiles/edit_cache.dir
+/mnt/c/Garbuzishe/Digital culture/build/CMakeFiles/rebuild_cache.dir
